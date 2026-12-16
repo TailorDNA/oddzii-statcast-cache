@@ -2,8 +2,8 @@
   "games": [],
   "metadata": {
     "cacheSource": "backend/statcast_sync.py",
-    "createdAtEpochMs": 1797323727692,
-    "generatedAtUtc": "2026-12-15T08:35:27.692856+00:00",
+    "createdAtEpochMs": 1797397220359,
+    "generatedAtUtc": "2026-12-16T05:00:20.359907+00:00",
     "rowCount": 0,
     "season": 2026,
     "slateDate": "2026-12-15",
